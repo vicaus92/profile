@@ -1,0 +1,92 @@
+h1 {
+    font-family: "Fraunces", serif;
+    font-size: 30px;
+    font-weight: 650;
+    color: #67517E;
+
+}
+
+h2 {
+  font-family: "Fraunces", serif;
+  font-size: 19px;
+  font-weight: 650;
+  display: block;
+  transform: skewX(-5deg);
+  color: #57416e;
+}
+
+img {
+  width: 100px;
+  height: 100px;
+}
+
+p {
+  margin: 10px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+a {
+    font-family: "EB Garamond", serif;
+    text-decoration: none;
+    color: #51217e;
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.container {
+  width: 500px;
+  margin: 0 auto;
+}
+  .text-center {
+  text-align: center;
+}
+
+.img-circle {
+  object-fit: cover;
+  object-position: 50% 80%;
+  border-radius: 50%;
+}
+
+.card-white {
+  background: white;
+  padding: 20px 40px 40px 40px;
+  border: 1px solid lightgrey;
+  margin: 20px 0px;
+  text-align: center;
+  box-shadow: 0px 8px 20px rgba(255, 101, 0, 0.45);
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline i {
+  font-size: 24px; /* ajustá el tamaño a gusto */
+}
+
+/* Default (desktop-first) styles here */
+
+/* For tablets */
+@media (max-width: 960px) {
+  .container {
+    max-width: 700px;
+  }
+}
+
+/* For small tablets / large phones */
+@media (max-width: 720px) {
+  .container {
+    max-width: 500px;
+    padding: 10px;
+  }
+}
+
+/* For mobile phones */
+@media (max-width: 540px) {
+  .container {
+    max-width: 300px;
+    font-size: 14px;
+  }
+}
